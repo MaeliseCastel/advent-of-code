@@ -70,14 +70,19 @@ private fun lookForDiagonalXMases(matrix: List<String>, lineIndex: Int, letterIn
 private fun isCorner(lineIndex: Int, letterIndex: Int): Boolean = lineIndex % 3 == 0 && letterIndex % 3 == 0
 
 private fun checkDiagonal(matrix: List<String>, lineIndex: Int, letterIndex: Int): Boolean {
-    val (m, a, s) = if (lineIndex == 0 && letterIndex == 0) {
-        Triple(matrix[1][1] == 'M', matrix[2][2] == 'A', matrix[3][3] == 'S')
-    } else if (lineIndex == 0 && letterIndex == 3) {
-        Triple(matrix[1][2] == 'M', matrix[2][1] == 'A', matrix[3][0] == 'S')
-    } else if (lineIndex == 3 && letterIndex == 0) {
-        Triple(matrix[2][1] == 'M', matrix[1][2] == 'A', matrix[0][3] == 'S')
-    } else {
-        Triple(matrix[2][2] == 'M', matrix[1][1] == 'A', matrix[0][0] == 'S')
+    val (m, a, s) = when {
+        lineIndex == 0 && letterIndex == 0 -> {
+            Triple(matrix[1][1] == 'M', matrix[2][2] == 'A', matrix[3][3] == 'S')
+        }
+        lineIndex == 0 && letterIndex == 3 -> {
+            Triple(matrix[1][2] == 'M', matrix[2][1] == 'A', matrix[3][0] == 'S')
+        }
+        lineIndex == 3 && letterIndex == 0 -> {
+            Triple(matrix[2][1] == 'M', matrix[1][2] == 'A', matrix[0][3] == 'S')
+        }
+        else -> {
+            Triple(matrix[2][2] == 'M', matrix[1][1] == 'A', matrix[0][0] == 'S')
+        }
     }
     return m && a && s
 }

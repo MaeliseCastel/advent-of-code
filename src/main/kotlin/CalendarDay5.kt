@@ -4,8 +4,7 @@ import java.util.*
 import kotlin.math.min
 
 fun calendarDay5() {
-    val rulesAndUpdates = {}.javaClass.getResource("/calendar_day_5.txt")!!.readText()
-        .split("\n\n")
+    val rulesAndUpdates = {}.javaClass.getResource("/calendar_day_5.txt")!!.readText().split("\n\n")
     val rules = rulesAndUpdates[0].split("\n")
     val pagesThatMustBeAfterByPage = mutableMapOf<Int, MutableList<Int>>()
     rules.map { rule ->
