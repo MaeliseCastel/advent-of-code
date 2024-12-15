@@ -10,5 +10,6 @@ fun main() {
 //    calendarDay6PartOne()
 //    calendarDay6PartTwo()
 //    calendarDay7()
-    calendarDay8()
+//    calendarDay8()
+    calendarDay9()
 }
