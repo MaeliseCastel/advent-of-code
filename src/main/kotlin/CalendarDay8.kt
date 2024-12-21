@@ -53,14 +53,6 @@ private fun getAntennasFrequencyAndPlace(lines: List<String>): Map<Char, List<Co
     return antennasTypeAndPlaces
 }
 
-private data class Coordinates(val line: Int, val column: Int) {
-    fun inMap(mapNumberOfLines: Int, mapNumberOfColumns: Int): Boolean {
-        val isLineInMap = line >= 0 && line <= mapNumberOfLines - 1
-        val isColumnInMap = column >= 0 && column <= mapNumberOfColumns - 1
-        return isLineInMap && isColumnInMap
-    }
-}
-
 private fun computeAntinnodeBehindCurrent(
     currentCoordinates: Coordinates,
     coordinateToCheckAntinnodeWith: Coordinates,
@@ -86,7 +78,13 @@ private fun computeAntinnodesOnMap(
         abs(currentCoordinates.column - coordinateToCheckAntinnodeWith.column),
     )
     val antinnodesBeforeCurrentCoordinates =
-        computeAntinnodesBefore(currentCoordinates, coordinateToCheckAntinnodeWith, distanceCoordinates, numberOfLines, numberOfColumns)
+        computeAntinnodesBefore(
+            currentCoordinates,
+            coordinateToCheckAntinnodeWith,
+            distanceCoordinates,
+            numberOfLines,
+            numberOfColumns,
+        )
     return listOf(currentCoordinates) + antinnodesBeforeCurrentCoordinates
 }
 
