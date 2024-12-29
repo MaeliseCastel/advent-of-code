@@ -6,4 +6,8 @@ data class Coordinates(val line: Int, val column: Int) {
         val isColumnInMap = column >= 0 && column <= mapNumberOfColumns - 1
         return isLineInMap && isColumnInMap
     }
+
+    operator fun plus(other: Coordinates): Coordinates {
+        return Coordinates(line + other.line, column + other.column)
+    }
 }

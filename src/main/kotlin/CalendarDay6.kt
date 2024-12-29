@@ -119,10 +119,6 @@ private fun Direction.getMatrixCoordinates(matrixMap: List<String>): Pair<Int, I
     return 0 to 0
 }
 
-enum class Direction {
-    UP, DOWN, LEFT, RIGHT
-}
-
 private fun computeNextPosition(guardCoordinates: Pair<Int, Int>, guardDirection: Direction): Pair<Int, Int> =
     when (guardDirection) {
         Direction.UP -> guardCoordinates.first - 1 to guardCoordinates.second
