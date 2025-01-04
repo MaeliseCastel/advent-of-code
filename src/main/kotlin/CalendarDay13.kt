@@ -51,12 +51,6 @@ private data class ClawMachine(
     @SerializedName("Prize") val prize: XYCoordinates,
 )
 
-private data class XYCoordinates(val x: Long, val y: Long) {
-    operator fun plus(other: XYCoordinates): XYCoordinates = XYCoordinates(x + other.x, y + other.y)
-    operator fun minus(other: XYCoordinates): XYCoordinates = XYCoordinates(x - other.x, y - other.y)
-
-}
-
 private data class Node(
     val xyCoordinates: XYCoordinates,
     val distance: Long,
