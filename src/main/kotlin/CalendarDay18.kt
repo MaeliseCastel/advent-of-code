@@ -78,4 +78,4 @@ private fun getNeighbours(
 private fun XYCoordinates.isValid(mapWidth: Int, mapHeight: Int, byteCoordinates: List<XYCoordinates>) =
     this.inMap(mapWidth, mapHeight) && this !in byteCoordinates
 
-private fun XYCoordinates.inMap(mapWidth: Int, mapHeight: Int) = this.x in 0..<mapWidth && this.y in 0..<mapHeight
+fun XYCoordinates.inMap(mapWidth: Int, mapHeight: Int) = this.x in 0..<mapWidth && this.y in 0..<mapHeight

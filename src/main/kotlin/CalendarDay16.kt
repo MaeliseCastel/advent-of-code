@@ -207,7 +207,7 @@ private fun XYCoordinates.move(direction: Direction) = when (direction) {
     Direction.RIGHT -> this + XYCoordinates(1, 0)
 }
 
-private fun getSpecificPosition(map: List<List<Char>>, specific: Char): XYCoordinates? {
+fun getSpecificPosition(map: List<List<Char>>, specific: Char): XYCoordinates? {
     map.forEachIndexed { lineIndex, line ->
         line.forEachIndexed { columnIndex, column ->
             if (column == specific) {
