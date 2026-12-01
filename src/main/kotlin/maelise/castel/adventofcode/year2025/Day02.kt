@@ -1,6 +1,6 @@
 package maelise.castel.adventofcode.year2025
 
-import maelise.castel.adventofcode.year2025.utils.readText
+import maelise.castel.adventofcode.common.utils.readText
 
 fun main() {
     val ranges =

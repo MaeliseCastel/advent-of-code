@@ -7,7 +7,7 @@ import javafx.scene.canvas.GraphicsContext
 import javafx.scene.layout.StackPane
 import javafx.scene.paint.Color
 import javafx.stage.Stage
-import maelise.castel.adventofcode.year2025.utils.readLines
+import maelise.castel.adventofcode.common.utils.readLines
 import kotlin.math.abs
 
 fun main() {

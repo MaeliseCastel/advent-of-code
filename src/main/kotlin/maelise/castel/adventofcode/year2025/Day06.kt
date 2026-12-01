@@ -1,6 +1,6 @@
 package maelise.castel.adventofcode.year2025
 
-import maelise.castel.adventofcode.year2025.utils.readColumns
+import maelise.castel.adventofcode.common.utils.readColumns
 
 fun main() {
     val verticals = readVerticalLines("/year2025/day06.txt")

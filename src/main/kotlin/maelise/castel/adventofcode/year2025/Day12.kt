@@ -1,7 +1,7 @@
 package maelise.castel.adventofcode.year2025
 
-import maelise.castel.adventofcode.year2025.utils.Matrix
-import maelise.castel.adventofcode.year2025.utils.readLines
+import maelise.castel.adventofcode.common.utils.Matrix
+import maelise.castel.adventofcode.common.utils.readLines
 
 // Helped by mdeshayes (thanks!!) for
 // 1. great advice on how to reason about general problems: find the immediate solution to the problem first, to prune

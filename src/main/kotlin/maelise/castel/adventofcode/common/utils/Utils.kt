@@ -1,4 +1,4 @@
-package maelise.castel.adventofcode.year2025.utils
+package maelise.castel.adventofcode.common.utils
 
 import kotlin.collections.map
 

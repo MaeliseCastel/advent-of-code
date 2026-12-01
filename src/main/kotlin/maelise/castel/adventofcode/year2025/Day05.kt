@@ -1,7 +1,7 @@
 package maelise.castel.adventofcode.year2025
 
-import maelise.castel.adventofcode.year2025.utils.Range
-import maelise.castel.adventofcode.year2025.utils.readText
+import maelise.castel.adventofcode.common.utils.Range
+import maelise.castel.adventofcode.common.utils.readText
 
 fun main() {
     val (rangesText, idsText) = readText("/year2025/day05.txt").split("\n\n")

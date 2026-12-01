@@ -1,7 +1,7 @@
 package maelise.castel.adventofcode.year2025
 
-import maelise.castel.adventofcode.year2025.utils.Matrix
-import maelise.castel.adventofcode.year2025.utils.readLines
+import maelise.castel.adventofcode.common.utils.Matrix
+import maelise.castel.adventofcode.common.utils.readLines
 
 private const val ROLL_PAPER = '@'
 

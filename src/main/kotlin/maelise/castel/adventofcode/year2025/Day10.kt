@@ -2,7 +2,7 @@ package maelise.castel.adventofcode.year2025
 
 import java.util.*
 import kotlin.math.roundToLong
-import maelise.castel.adventofcode.year2025.utils.readLines
+import maelise.castel.adventofcode.common.utils.readLines
 
 private const val LIGHT_ON = '#'
 private const val LIGHT_OFF = '.'

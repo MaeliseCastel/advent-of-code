@@ -1,6 +1,6 @@
 package maelise.castel.adventofcode.year2025
 
-import maelise.castel.adventofcode.year2025.utils.readLines
+import maelise.castel.adventofcode.common.utils.readLines
 import kotlin.math.abs
 
 private const val STARTING_INDEX = 50
