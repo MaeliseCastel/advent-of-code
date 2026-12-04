@@ -19,4 +19,8 @@ data class Range(val start: Long, val end: Long)
 data class Matrix<T>(val grid: List<List<T>>) {
     val numberOfRows: Int = grid.size
     val numberOfColumns: Int = if (grid.isNotEmpty()) grid[0].size else 0
+
+    fun isPointOnGrid(line: Int, column: Int): Boolean {
+        return line in 0 until numberOfRows && column in 0 until numberOfColumns
+    }
 }
