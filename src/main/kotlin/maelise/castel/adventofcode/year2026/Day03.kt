@@ -2,6 +2,7 @@ package maelise.castel.adventofcode.year2026
 
 import kotlin.math.min
 import maelise.castel.adventofcode.common.utils.Matrix
+import maelise.castel.adventofcode.common.utils.Point
 import maelise.castel.adventofcode.common.utils.readLines
 
 fun main() {
@@ -26,8 +27,6 @@ fun main() {
 }
 
 private data class Square(val points: List<Point>)
-
-private data class Point(val line: Int, val column: Int)
 
 // we assume map is a square
 private fun Matrix<Boolean>.getDownRightRegularSquares(line: Int, column: Int): List<Square> {

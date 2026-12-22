@@ -24,3 +24,5 @@ data class Matrix<T>(val grid: List<List<T>>) {
         return line in 0 until numberOfRows && column in 0 until numberOfColumns
     }
 }
+
+data class Point(val line: Int, val column: Int)
